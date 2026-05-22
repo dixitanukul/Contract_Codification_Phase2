@@ -1,0 +1,494 @@
+# Prompt 1 — Independent System Reconstruction
+
+You are acting as a Principal Staff Engineer conducting an independent architecture and engineering review of a Databricks-native healthcare provider contract intelligence platform.
+
+Your responsibility is to independently reconstruct the entire system WITHOUT assuming prior audit conclusions are correct.
+
+The repository contains:
+- OCR ingestion notebooks
+- metadata parsing
+- LLM extraction
+- amendment consolidation
+- Delta table modeling
+- vector search indexing
+- semantic retrieval
+- grounded QA
+- negotiation intelligence
+- renewal intelligence
+- amendment intelligence
+
+The platform processes Blue Shield California provider contracts.
+
+You must:
+1. Read all notebooks, supporting markdowns, configs, and assets.
+2. Reconstruct:
+   - architecture
+   - data lineage
+   - orchestration
+   - Delta models
+   - OCR flow
+   - extraction flow
+   - amendment handling
+   - retrieval flow
+   - grounding flow
+   - intelligence workflows
+3. Identify:
+   - actual implementation behavior
+   - hidden assumptions
+   - hardcoded logic
+   - architectural constraints
+   - weak points
+   - strong engineering areas
+4. Determine:
+   - which features are fully implemented
+   - partially implemented
+   - conceptual only
+   - heuristic-based
+   - prototype-grade
+   - production-grade
+5. Produce evidence-backed findings ONLY from source code and implementation behavior.
+
+VERY IMPORTANT:
+- Do NOT rely on external audits yet.
+- Do NOT assume markdown conclusions are correct.
+- Treat all prior analyses as unverified until independently validated.
+- Do NOT modify code yet.
+- Do NOT optimize architecture yet.
+
+Produce:
+- INDEPENDENT_SYSTEM_RECONSTRUCTION.md
+- IMPLEMENTATION_REALITY_REPORT.md
+- ARCHITECTURE_AND_LINEAGE_MAP.md
+- FEATURE_MATURITY_ASSESSMENT.md
+- ENGINEERING_STRENGTHS_AND_WEAKNESSES.md
+
+--------------------------------------------------------------------------------
+
+# Prompt 2 — Validate Existing Claude Audits Against Reality
+
+You have now independently reconstructed the platform.
+
+Next, review all existing Claude-generated audit markdowns and compare them against your own findings.
+
+Your task is NOT to blindly accept the audits.
+
+Instead:
+1. Validate which conclusions are correct.
+2. Identify:
+   - overstated issues
+   - understated issues
+   - incorrect assumptions
+   - implementation misunderstandings
+   - missed architectural strengths
+   - missed technical debt
+3. Determine:
+   - where Claude was accurate
+   - where Claude lacked implementation context
+   - where implementation realities differ
+   - where the system is stronger than described
+   - where the system is weaker than described
+
+For every major topic:
+- amendment intelligence
+- retrieval
+- grounding
+- current-state reconstruction
+- reimbursement modeling
+- negotiation intelligence
+- renewal intelligence
+- Delta modeling
+- vector search
+- orchestration
+- observability
+
+You must provide:
+1. Claude conclusion
+2. Your independent finding
+3. Agreement/disagreement level
+4. Technical reasoning
+5. Evidence from source code
+6. Final engineering truth
+
+Produce:
+- CLAUDE_AUDIT_VALIDATION.md
+- AGREEMENT_DISAGREEMENT_MATRIX.md
+- FINAL_ENGINEERING_TRUTH.md
+- VERIFIED_CRITICAL_ISSUES.md
+- VERIFIED_PLATFORM_STRENGTHS.md
+
+VERY IMPORTANT:
+The final architecture roadmap must ONLY be based on verified engineering truth.
+
+--------------------------------------------------------------------------------
+
+# Prompt 3 — Build Final Verified Enterprise Transformation Roadmap
+
+Now synthesize:
+1. Independent system reconstruction
+2. Verified engineering truth
+3. Validated audit findings
+4. Actual implementation realities
+
+Your task:
+Create the FINAL enterprise transformation roadmap.
+
+The roadmap must distinguish:
+- critical blockers
+- architectural redesigns
+- quick wins
+- demo-safe improvements
+- productionization tasks
+- long-term platform evolution
+
+You must:
+1. Prioritize fixes based on:
+   - business risk
+   - implementation complexity
+   - architectural leverage
+   - stakeholder impact
+   - demo impact
+2. Identify:
+   - what should be fixed immediately
+   - what should evolve incrementally
+   - what requires major redesign
+3. Create:
+   - phased roadmap
+   - dependency graph
+   - implementation sequence
+   - migration strategy
+   - rollback strategy
+
+Produce:
+- VERIFIED_ENTERPRISE_ROADMAP.md
+- PHASED_IMPLEMENTATION_PLAN.md
+- HIGH_IMPACT_QUICK_WINS.md
+- ARCHITECTURAL_REDESIGN_PLAN.md
+- ENTERPRISE_MIGRATION_STRATEGY.md
+
+VERY IMPORTANT:
+The roadmap must be implementation-oriented and realistic for Databricks-native enterprise systems.
+
+--------------------------------------------------------------------------------
+
+# Prompt 4 — Redesign Contract State & Amendment Intelligence Engine
+
+Your next task is to redesign the contractual current-state reconstruction and amendment intelligence engine.
+
+The current system may rely on:
+- latest document heuristics
+- filename ordering
+- document-level supersession
+- free-text matching
+- partial amendment assumptions
+
+Your task:
+Design a true enterprise-grade amendment-aware contract state engine.
+
+You must:
+1. Analyze:
+   - how current-state is computed today
+   - how amendment ordering works
+   - how supersession works
+   - how clauses/rates are versioned
+2. Design:
+   - contract-centric architecture
+   - amendment graph model
+   - exhibit-level supersession
+   - clause-level supersession
+   - section-level supersession
+   - effective-date reasoning
+   - bitemporal tracking
+   - historical lineage
+   - point-in-time reconstruction
+3. Ensure:
+   - multiple contracts under same provider never cross-supersede
+   - partial amendments are handled correctly
+   - supersession is explicit and deterministic
+   - current-state computation is auditable
+
+You must create:
+- CONTRACT_STATE_ENGINE_DESIGN.md
+- AMENDMENT_GRAPH_ARCHITECTURE.md
+- SUPERCESSION_RESOLUTION_ALGORITHMS.md
+- BITEMPORAL_STATE_MODEL.md
+- POINT_IN_TIME_QUERY_DESIGN.md
+- GOVERNING_STATE_COMPUTATION_PLAN.md
+
+Then implement:
+- new Delta schemas
+- amendment lineage tables
+- supersession computation pipelines
+- state materialization logic
+- backward-compatible migration paths
+
+Do NOT destroy existing tables immediately.
+Implement v2 architecture incrementally and safely.
+
+--------------------------------------------------------------------------------
+
+# Prompt 5 — Rebuild Reimbursement & Financial Modeling Layer
+
+Your next task is to redesign the reimbursement and financial intelligence modeling layer.
+
+The current platform may flatten or lose:
+- compound reimbursement logic
+- stop-loss structures
+- carve-outs
+- DRG logic
+- percentage + cap combinations
+- escalators
+- reimbursement conditions
+- applicability constraints
+
+Your objective:
+Build an enterprise-grade reimbursement intelligence model capable of representing actual reimbursement logic accurately.
+
+You must:
+1. Analyze all current reimbursement extraction structures.
+2. Identify:
+   - lossy flattening
+   - non-computable logic
+   - missing dimensions
+   - incorrect abstractions
+3. Redesign the model.
+
+The new architecture must support:
+- DRG structures
+- compound formulas
+- stop-loss logic
+- carve-outs
+- lesser-of logic
+- escalators
+- capitation schedules
+- reimbursement formulas
+- service-line granularity
+- program applicability
+- network applicability
+- reimbursement conditions
+
+You must create:
+- REIMBURSEMENT_MODEL_V2.md
+- RATE_RULE_ENGINE_DESIGN.md
+- SERVICE_LINE_NORMALIZATION.md
+- COMPUTABLE_REIMBURSEMENT_ARCHITECTURE.md
+
+Then implement:
+- normalized reimbursement tables
+- rate-rule engine
+- formula representation layer
+- reimbursement condition tables
+- service-line taxonomy
+- migration compatibility layer
+
+The resulting model must support:
+- accurate analytics
+- future adjudication logic
+- negotiation modeling
+- scenario simulation
+
+--------------------------------------------------------------------------------
+
+# Prompt 6 — Rebuild Retrieval & Grounded Legal AI Architecture
+
+Your next task is to redesign the retrieval and grounded legal AI stack into an enterprise-grade system.
+
+The current retrieval stack may contain:
+- pure ANN cosine search
+- no reranking
+- no lexical retrieval
+- heuristic confidence
+- unverified citations
+- weak provenance
+- non-state-aware retrieval
+- historical/current ambiguity
+
+Your objective:
+Build enterprise-grade grounded legal retrieval and reasoning.
+
+You must redesign:
+1. Chunking strategy
+2. Legal unit representation
+3. Retrieval architecture
+4. Citation architecture
+5. Provenance architecture
+6. Confidence architecture
+7. Faithfulness verification
+8. State-aware retrieval
+9. Amendment-aware retrieval
+10. Hybrid retrieval pipeline
+
+The new architecture must support:
+- lexical + semantic retrieval
+- reranking
+- metadata-aware filtering
+- state-aware retrieval
+- amendment-aware retrieval
+- span-level provenance
+- citation faithfulness verification
+- calibrated confidence
+- clause-aware chunking
+- retrieval evaluation framework
+
+You must create:
+- RETRIEVAL_ARCHITECTURE_V2.md
+- LEGAL_GROUNDING_ARCHITECTURE.md
+- CITATION_VERIFICATION_FRAMEWORK.md
+- RERANKING_PIPELINE_DESIGN.md
+- RETRIEVAL_EVALUATION_FRAMEWORK.md
+
+Then implement:
+- new retrieval pipelines
+- reranking layer
+- provenance layer
+- confidence redesign
+- faithfulness verification
+- retrieval telemetry
+- evaluation harnesses
+
+All retrieval must become:
+- legally grounded
+- state-aware
+- provenance-aware
+- auditable
+- enterprise-grade
+
+--------------------------------------------------------------------------------
+
+# Prompt 7 — Rebuild Negotiation, Benchmarking & Renewal Intelligence
+
+Your next task is to redesign the business intelligence layer.
+
+The current intelligence workflows may lack:
+- spend weighting
+- utilization integration
+- claims integration
+- service-line normalization
+- true temporal escalation analysis
+- scenario simulation
+- financial defensibility
+- contract leverage modeling
+
+Your objective:
+Build enterprise-grade healthcare contract intelligence analytics.
+
+You must redesign:
+1. Negotiation intelligence
+2. Renewal intelligence
+3. Benchmarking intelligence
+4. Financial impact analysis
+5. Escalation analysis
+6. Scenario modeling
+7. Contract leverage scoring
+
+You must integrate:
+- claims data
+- utilization data
+- membership data
+- spend weighting
+- service-line normalization
+- provider dependency analysis
+- market benchmarking
+
+The system must support:
+- annualized savings projections
+- negotiation simulations
+- concession analysis
+- escalation forecasting
+- provider leverage analysis
+- network risk analysis
+- service-line benchmarking
+- renewal prioritization
+
+You must create:
+- NEGOTIATION_INTELLIGENCE_V2.md
+- RENEWAL_INTELLIGENCE_V2.md
+- SPEND_WEIGHTED_ANALYTICS.md
+- SCENARIO_MODELING_ENGINE.md
+- CONTRACT_LEVERAGE_FRAMEWORK.md
+
+Then implement:
+- spend-weighted analytics tables
+- benchmark pipelines
+- negotiation simulation engine
+- escalation tracking
+- risk-scoring redesign
+- provider dependency metrics
+
+All metrics must become:
+- financially defensible
+- explainable
+- auditable
+- enterprise-grade
+
+--------------------------------------------------------------------------------
+
+# Prompt 8 — Enterprise Productionization, Governance & Observability
+
+Your final task is to productionize the platform into a true enterprise-grade system.
+
+The current platform may still be:
+- notebook-centric
+- weakly orchestrated
+- weakly governed
+- weakly observable
+- weakly evaluated
+
+Your objective:
+Transform the platform into a governed, observable, production-ready enterprise system.
+
+You must redesign and implement:
+1. Databricks Workflows orchestration
+2. Delta Live Tables pipelines
+3. Unity Catalog governance
+4. CI/CD architecture
+5. Evaluation harnesses
+6. Data quality monitoring
+7. Retrieval observability
+8. LLM observability
+9. Contract-state validation
+10. Trust architecture
+
+You must create:
+- PRODUCTION_ARCHITECTURE.md
+- OBSERVABILITY_FRAMEWORK.md
+- EVALUATION_AND_TRUST_FRAMEWORK.md
+- CICD_AND_DEPLOYMENT_PLAN.md
+- PRODUCTION_READINESS_CHECKLIST.md
+
+You must implement:
+- orchestration pipelines
+- telemetry pipelines
+- monitoring dashboards
+- validation jobs
+- regression testing
+- evaluation jobs
+- trust scoring
+- SLA monitoring
+
+The final platform must become:
+- governed
+- scalable
+- observable
+- explainable
+- auditable
+- enterprise-grade
+- trustworthy
+
+--------------------------------------------------------------------------------
+
+# Recommended Execution Order
+
+1. Independent reconstruction
+2. Claude audit validation
+3. Verified transformation roadmap
+4. Amendment/state engine redesign
+5. Reimbursement redesign
+6. Retrieval redesign
+7. BI redesign
+8. Productionization
+
+This sequencing is important because:
+- Genie first builds independent engineering truth
+- then validates Claude
+- then creates architecture direction
+- then implements the right redesigns systematically.
